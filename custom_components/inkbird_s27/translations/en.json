@@ -1,0 +1,35 @@
+{
+  "config": {
+    "flow_title": "{name}",
+    "step": {
+      "bluetooth_confirm": {
+        "title": "Add Inkbird S27?",
+        "description": "Detected {device}. Compare the Bluetooth address or pit temperature with your controller. Enable Active scanning on a nearby scanner if temperatures are missing."
+      },
+      "user": {
+        "title": "Choose your Inkbird S27",
+        "description": "Compare the Bluetooth address and any pit reading with your controller. Signal strength alone does not identify a device. If unsure, switch on only the controller you want and check the Bluetooth advertisement monitor.",
+        "data": {"address": "Controller"}
+      },
+      "manual": {
+        "title": "Enter the S27 Bluetooth address",
+        "description": "In Settings → Connectivity → Bluetooth → Advertisement monitor, find S27 with service FFF0. Copy the controller address, not the scanner source. A manual entry will wait for valid packets.",
+        "data": {"address": "Bluetooth address (AA:BB:CC:DD:EE:FF)"}
+      }
+    },
+    "error": {"invalid_address": "Enter six hexadecimal pairs, for example AA:BB:CC:DD:EE:FF."},
+    "abort": {
+      "already_configured": "This controller is already configured.",
+      "not_supported": "This is not a recognised S27 Bluetooth advertisement."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Temperature history",
+        "description": "Record unchanged pit and probe temperatures on the next valid packet after this interval. Changes appear immediately. Set 0 for changes only.",
+        "data": {"refresh_seconds": "Repeat interval (seconds)"}
+      }
+    }
+  }
+}

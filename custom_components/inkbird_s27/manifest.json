@@ -1,0 +1,20 @@
+{
+  "domain": "inkbird_s27",
+  "name": "Inkbird Passive BLE",
+  "bluetooth": [
+    {
+      "connectable": false,
+      "local_name": "S27",
+      "service_uuid": "0000fff0-0000-1000-8000-00805f9b34fb"
+    }
+  ],
+  "codeowners": ["@Armadillo1"],
+  "config_flow": true,
+  "dependencies": ["bluetooth", "bluetooth_adapters"],
+  "documentation": "https://github.com/Armadillo1/ha-inkbird-passive",
+  "integration_type": "device",
+  "iot_class": "local_push",
+  "issue_tracker": "https://github.com/Armadillo1/ha-inkbird-passive/issues",
+  "requirements": [],
+  "version": "1.4.0b1"
+}
